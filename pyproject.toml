@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embedding-drift"
+version = "0.1.0"
+description = "Detect drift between two sets of embeddings: MMD permutation test, centroid shift and novel items, for RAG and LLM apps"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sri Ruthuhasa Komma" }]
+
+[project.scripts]
+embedding-drift = "embedding_drift.__main__:main"
+
+[tool.setuptools]
+packages = ["embedding_drift"]
